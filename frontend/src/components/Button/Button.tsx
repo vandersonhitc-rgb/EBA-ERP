@@ -1,13 +1,15 @@
 
 
+import type { ReactNode } from 'react'
+
 type ButtonProps = {
-  children: React.ReactNode
+  children: ReactNode
   onClick: () => void
 }
 
 function Button({ children, onClick }: ButtonProps) {
   return (
-    <button type="button" onClick={onClick}>
+    <button className="button" type="button" onClick={onClick}>
       {children}
     </button>
   )
