@@ -16,6 +16,27 @@ function Sidebar() {
           <li>
             <NavLink to="/nova-venda">PDV / Vendas</NavLink>
           </li>
+          <li>
+            <NavLink to="/produtos-servicos">Produtos e Serviços</NavLink>
+          </li>
+          <li>
+            <NavLink to="/estoque">Estoque</NavLink>
+          </li>
+          <li>
+            <NavLink to="/compras">Compras</NavLink>
+          </li>
+          <li>
+            <NavLink to="/fornecedores">Fornecedores</NavLink>
+          </li>
+          <li>
+            <NavLink to="/clientes">Clientes</NavLink>
+          </li>
+          <li>
+            <NavLink to="/contas-a-pagar">Contas a Pagar</NavLink>
+          </li>
+          <li>
+            <NavLink to="/contas-a-receber">Contas a Receber</NavLink>
+          </li>
         </ul>
       </nav>
     </aside>

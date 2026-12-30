@@ -1,3 +1,8 @@
 node_modules/
 dist/
 .env
+backend/target/
+
+# Arquivos de ambiente específicos
+.env.*
+!**/.env.example
